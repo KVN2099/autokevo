@@ -1,0 +1,19 @@
+{
+  "name": "autokevo — ai todo",
+  "short_name": "autokevo",
+  "description": "Self-hosted terminal-style AI to-do, powered by a local LLM.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0e14",
+  "theme_color": "#0b0e14",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
